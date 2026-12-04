@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B0812">
+  <meta name="description" content="Como o English with Lumi Backup usa, armazena e protege dados e permissões do Google Drive.">
+  <title>Política de Privacidade · English with Lumi Backup</title>
+  <link rel="canonical" href="https://vitorsdp.github.io/english-with-lumi-backup-info/privacidade/">
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#principal">Ir para o conteúdo</a>
+  <header class="site-header frame">
+    <a class="brand" href="../" aria-label="English with Lumi Backup — início">
+      <img src="../assets/lumi.png" alt="" width="44" height="44">
+      <span>English with Lumi <small>Backup</small></span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="../">Visão geral</a>
+      <a href="../privacidade/" aria-current="page">Privacidade</a>
+      <a href="../termos/">Termos</a>
+    </nav>
+  </header>
+  <main class="frame document" id="principal" aria-labelledby="title">
+    <header class="page-title">
+  <p class="eyebrow">English with Lumi Backup</p>
+  <h1 id="title">Política de Privacidade</h1>
+  <p class="lede">Como o serviço usa a autorização do Google Drive e protege as cópias do progresso.</p>
+  <p class="updated">Atualizada em <time datetime="2026-12-04">4 de dezembro de 2026</time></p>
+</header>
+<div class="legal">
+  <section><h2>Dados incluídos na cópia</h2><p>A rotina lê o catálogo versionado e os registros de estudo necessários à recuperação, como progresso, titularidade, rascunhos, respostas, tentativas e recibos de importação. O arquivo não inclui senhas, sessões do Supabase Auth ou segredos do aplicativo.</p></section>
+  <section><h2>Acesso ao Google Drive</h2><p>O serviço solicita <code>https://www.googleapis.com/auth/drive.file</code> para criar e gerenciar os arquivos de backup aos quais o cliente tem acesso. Esse escopo não concede acesso geral ao Drive. A rotina verifica se a pasta dedicada é privada e usa seus identificadores e metadados para enviar, reler, conferir e aplicar a retenção dos backups. A autorização offline permite a execução programada.</p></section>
+  <section><h2>Uso, armazenamento e compartilhamento</h2><p>Os dados do Google Drive são usados para operar, verificar e restaurar os backups. As cópias cifradas ficam na pasta privada do Drive. As credenciais OAuth são mantidas como segredos de execução do GitHub Actions. O GitHub Actions executa a rotina e o Google Drive armazena os arquivos. O serviço não vende dados do Google, não os usa para publicidade e não os compartilha para fins alheios ao backup.</p><p>O uso e a transferência dos dados recebidos das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo seus requisitos de Uso Limitado.</p></section>
+  <section><h2>Criptografia e retenção</h2><p>O arquivo é cifrado com AES-256-GCM antes do envio. Uma chave aleatória por cópia é protegida com RSA-OAEP e SHA-256. A chave privada de recuperação fica fora do Drive e do GitHub Actions. Após o envio, a rotina relê o arquivo e confere o SHA-256. A retenção é de 30 dias e a exclusão programada só ocorre após uma nova cópia verificada.</p></section>
+  <section><h2>Revogação, exclusão e contato</h2><p>Você pode revogar a autorização pelo <a href="https://myaccount.google.com/connections">painel de conexões da Conta Google</a>. A revogação impede novos acessos e não apaga cópias existentes. Você pode removê-las diretamente da pasta no Drive. Para dúvidas sobre esta política, use o <a href="https://github.com/vitorsdp/english-with-lumi-backup-info/issues/new">canal público do projeto</a> e evite publicar credenciais, dados de aprendizagem ou outras informações pessoais.</p></section>
+</div>
+  </main>
+  <footer class="site-footer frame">
+    <span>English with Lumi Backup</span>
+    <nav aria-label="Documentos do serviço">
+      <a href="../privacidade/">Política de Privacidade</a>
+      <a href="../termos/">Termos de Serviço</a>
+    </nav>
+  </footer>
+</body>
+</html>

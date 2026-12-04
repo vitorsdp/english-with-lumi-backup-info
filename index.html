@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B0812">
+  <meta name="description" content="Conheça o serviço de backup cifrado do English with Lumi e seu acesso limitado ao Google Drive.">
+  <title>English with Lumi Backup</title>
+  <link rel="canonical" href="https://vitorsdp.github.io/english-with-lumi-backup-info/">
+  <link rel="icon" href="./assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="./assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#principal">Ir para o conteúdo</a>
+  <header class="site-header frame">
+    <a class="brand" href="./" aria-label="English with Lumi Backup — início">
+      <img src="./assets/lumi.png" alt="" width="44" height="44">
+      <span>English with Lumi <small>Backup</small></span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="./" aria-current="page">Visão geral</a>
+      <a href="./privacidade/">Privacidade</a>
+      <a href="./termos/">Termos</a>
+    </nav>
+  </header>
+  <main class="frame" id="principal" aria-labelledby="title">
+    <section class="hero" aria-labelledby="title">
+  <div>
+    <p class="eyebrow">Google Drive · Backup e restauração</p>
+    <h1 id="title">English with<br>Lumi Backup</h1>
+    <p class="lede">Uma cópia cifrada do seu progresso de estudo, guardada em uma pasta privada do Google Drive.</p>
+    <p class="summary">O serviço de backup é separado do aplicativo de estudos. Quando habilitado, executa a cópia automaticamente e confirma a integridade do arquivo armazenado.</p>
+    <a class="button" href="#funcionamento">Como funciona</a>
+  </div>
+  <div class="hero-panel">
+    <img src="./assets/lumi.png" width="72" height="72" alt="">
+    <dl>
+      <div><dt>Acesso ao Drive</dt><dd><code>drive.file</code></dd></div>
+      <div><dt>Criptografia</dt><dd>AES-256-GCM</dd></div>
+      <div><dt>Retenção programada</dt><dd>30 dias</dd></div>
+    </dl>
+  </div>
+</section>
+<section class="overview" id="funcionamento" aria-labelledby="process">
+  <h2 id="process">Como funciona</h2>
+  <div class="steps">
+    <article><h3>Cifra antes do envio</h3><p>O conteúdo é cifrado antes de sair da rotina de backup. A chave privada de restauração fica com o titular, fora do Drive e do GitHub Actions.</p></article>
+    <article><h3>Acessa só arquivos autorizados</h3><p>O escopo <code>drive.file</code> permite trabalhar com arquivos criados pelo serviço ou autorizados para ele. A rotina opera na pasta privada dedicada aos backups do Lumi.</p></article>
+    <article><h3>Confere a cópia no Drive</h3><p>Depois do envio, a rotina baixa o arquivo e compara o SHA-256. A retenção só remove cópias antigas após a verificação de uma nova cópia.</p></article>
+  </div>
+</section>
+  </main>
+  <footer class="site-footer frame">
+    <span>English with Lumi Backup</span>
+    <nav aria-label="Documentos do serviço">
+      <a href="./privacidade/">Política de Privacidade</a>
+      <a href="./termos/">Termos de Serviço</a>
+    </nav>
+  </footer>
+</body>
+</html>
